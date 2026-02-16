@@ -1,4 +1,4 @@
-## Hi there 👋
+## Paloma Medeiros 👋
 
 <!--
 **Palomaml25/palomaml25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
